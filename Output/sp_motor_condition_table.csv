@@ -1,0 +1,6 @@
+Condition,LineCurrent_A,MainCurrent_A,AuxCurrent_A,Speed_rpm,Slip_pct,Torque_Nm,PowerFactor,InputPower_W,Efficiency_pct,TorqueRipple_Nm,SpeedRipple_rpm
+Healthy,1.603,1.176,1.887,1441.413,3.906,2.183,1,368.704,89.362,1.422,2.159
+Overload,1.979,1.295,1.862,1424.924,5.005,2.766,1,455.175,90.663,1.022,1.552
+Capacitor Degradation,1.907,1.968,1.094,1437.677,4.155,2.171,0.817,358.422,91.172,0.822,1.25
+Stator Resistance Fault,1.69,1.128,1.893,1441.091,3.927,2.181,0.999,388.513,84.721,1.378,2.093
+Bearing-Load Modulation,1.66,1.191,1.883,1439.077,4.062,2.266,0.998,381.017,89.627,1.38,4.87
